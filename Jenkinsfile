@@ -16,7 +16,7 @@ pipeline{
       stage ('deploy via ansible plugin') {
         steps {
           ansiblePlaybook(
-               playbook: 'ansidocker-23-12-26/deploy.yml',
+               playbook: 'ansidocker-23-12-26/deploy.yaml',
                inventory: 'ansidocker-23-12-26/hosts.ini',
                credentialsId: '${ANSIBLE_SSH_ID}',
                extras: """
@@ -24,7 +24,7 @@ pipeline{
   '{"image_name":"${IMAGE_NAME}","image_tag":"${IMAGE_TAG}","container_name":"${container_NAME}"}'
                 """,
                 colorized: true,
-            diableHostkeyChecking: true
+                disableHostkeyChecking: true
           )
         }
       }
