@@ -20,7 +20,7 @@ pipeline{
                inventory: 'ansidocker/hosts.ini',
                credentialsId: '${ANISBLE_SSH_ID}',
                extras: """
-                  ---extra-vars
+                  --extra-vars
   '{"image_name":"${IMAGE_NAME}","image_tag":"${IMAGE_TAG}","container_name":"${container_NAME}"}'
                 """,
                 colorized: true,
