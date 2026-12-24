@@ -18,7 +18,7 @@ pipeline{
           ansiblePlaybook(
                playbook: 'ansidocker-23-12-26/deploy.yaml',
                inventory: 'ansidocker-23-12-26/hosts.ini',
-               credentialsId: '${ANSIBLE_SSH_ID}',
+               credentialsId: '${ubuntu}',
                extras: """
                   ---extra-vars
   '{"image_name":"${IMAGE_NAME}","image_tag":"${IMAGE_TAG}","container_name":"${container_NAME}"}'
