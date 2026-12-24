@@ -16,8 +16,8 @@ pipeline{
       stage ('deploy via ansible plugin') {
         steps {
           ansiblePlaybook(
-               playbook: 'ansidocker-23-12-26/deploy.yaml',
-               inventory: 'ansidocker-23-12-26/hosts.ini',
+               playbook: 'ansidocker-23-12-26-/deploy.yaml',
+               inventory: 'ansidocker-23-12-26-/hosts.ini',
                credentialsId: '${ANISBLE_SSH_ID}',
                extras: """
                   ---extra-vars
