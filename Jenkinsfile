@@ -24,7 +24,7 @@ pipeline{
   '{"image_name":"${IMAGE_NAME}","image_tag":"${IMAGE_TAG}","container_name":"${container_NAME}"}'
                 """,
                 colorized: true,
-                disableHostkeyChecking: true
+                disableHostKeyChecking: true
           )
         }
       }
