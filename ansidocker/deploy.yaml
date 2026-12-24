@@ -19,7 +19,7 @@
      build:
       path: "{{ playbook_dir }}/.."
      source: build
-    force_source: yes
+     force_source: yes
 
  - name: stop existing container
    docker_container:
