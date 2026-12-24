@@ -16,7 +16,7 @@
     docker_image
      name: "{{ image_name }}"
      tag: "{{ image_tag }}"
-    build:
+     build:
       path: "{{ playbook_dir }}/.."
      source: build
     force_source: yes
