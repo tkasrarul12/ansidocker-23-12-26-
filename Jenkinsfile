@@ -3,7 +3,7 @@ pipeline{
 
   environment {
     IMAGE_NAME = "myapp"
-    IMAGE_TAG = "${BUILD_NUMBER}
+    IMAGE_TAG = "${BUILD_NUMBER}"
     CONTAINER_NAME = "myapp-container"
     ANSIBLE_SSH_ID = "ubuntu"
   }
