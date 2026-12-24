@@ -23,23 +23,23 @@
 
  - name: stop existing container
    docker_container:
-    name: "{{ container_name }}"
-    state: stopped
+     name: "{{ container_name }}"
+     state: stopped
    ignore_errors: true
 
  - name: remove existing cont
    docker_container: 
-    name: "{{ container_name }}"
-    state: absent
+     name: "{{ container_name }}"
+     state: absent
    ignore_errors: true
 
  - name: run new cont
    docker_container:
-    name: "{{ container_name }}"
-    image: "{{ image_name }}:{{ image_tag }}"
-    state: started
-    restart_policy: always
-    ports: 
-      - "{{ host_port }}:{{ container_port }}"
+     name: "{{ container_name }}"
+     image: "{{ image_name }}:{{ image_tag }}"
+     state: started
+     restart_policy: always
+     ports: 
+       - "{{ host_port }}:{{ container_port }}"
     
       
