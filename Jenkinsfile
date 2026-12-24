@@ -13,7 +13,7 @@ pipeline{
           checkout scm
         }
       } 
-      stage ('deploy via ansible plugin') {
+      stage('deploy via ansible plugin') {
         steps {
           ansiblePlaybook(
                playbook: 'ansidocker/deploy.yaml',
