@@ -6,7 +6,7 @@
   vars:
     image_name: myapp
     image_tag: latest
-    container_name: myapp-con1
+    container_name: myapp-container
     container_port: 8080
     host_port: 8080
 
